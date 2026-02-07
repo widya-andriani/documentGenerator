@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="width_logo">130dp</dimen>
+    <dimen name="height_logo">55dp</dimen>
+
+    <dimen name="sp_10">10sp</dimen>
+    <dimen name="sp_12">12sp</dimen>
+    <dimen name="sp_14">14sp</dimen>
+    <dimen name="sp_16">16sp</dimen>
+    <dimen name="sp_18">18sp</dimen>
+    <dimen name="sp_22">22sp</dimen>
+    <dimen name="sp_20">20sp</dimen>
+    <dimen name="sp_24">24sp</dimen>
+    <dimen name="sp_28">28sp</dimen>
+    <dimen name="sp_30">30sp</dimen>
+    <dimen name="sp_32">32sp</dimen>
+
+    <dimen name="dp_1">1dp</dimen>
+    <dimen name="dp_3">3dp</dimen>
+    <dimen name="dp_5">5dp</dimen>
+    <dimen name="dp_6">6dp</dimen>
+    <dimen name="dp_8">8dp</dimen>
+    <dimen name="dp_10">10dp</dimen>
+    <dimen name="dp_12">12dp</dimen>
+    <dimen name="dp_14">14dp</dimen>
+    <dimen name="dp_15">15dp</dimen>
+    <dimen name="dp_16">16dp</dimen>
+    <dimen name="dp_18">18dp</dimen>
+    <dimen name="dp_20">20dp</dimen>
+    <dimen name="dp_24">24dp</dimen>
+    <dimen name="dp_28">28dp</dimen>
+    <dimen name="dp_30">30dp</dimen>
+    <dimen name="dp_35">35dp</dimen>
+    <dimen name="dp_40">40dp</dimen>
+    <dimen name="dp_50">50dp</dimen>
+    <dimen name="dp_56">56dp</dimen>
+    <dimen name="dp_60">60dp</dimen>
+    <dimen name="dp_70">70dp</dimen>
+    <dimen name="dp_75">75dp</dimen>
+    <dimen name="dp_90">90dp</dimen>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="alert_width_small">140dp</dimen>
+    <dimen name="alert_width">280dp</dimen>
+    <dimen name="alert_height">180dp</dimen>
+    <dimen name="common_circle_width">3dp</dimen>
+    <dimen name="progress_circle_radius">34dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="edit_height">50dp</dimen>
+    <dimen name="tab_height">50dp</dimen>
+    <dimen name="process_wheel">60dp</dimen>
+    <dimen name="dialog_icon">50dp</dimen>
+    <dimen name="grid_item">38dp</dimen>
+    <dimen name="clss_light">30dp</dimen>
+
+    <!--vertical space-->
+    <dimen name="space_vertical_small">8dp</dimen>
+    <dimen name="space_vertical">24dp</dimen>
+    <dimen name="space_vertical_large">48dp</dimen>
+
+
+    <!--horizontal space -->
+    <dimen name="space_horizontal_small">8dp</dimen>
+    <dimen name="space_horizontal">16dp</dimen>
+    <dimen name="space_horizontal_2">6dp</dimen>
+
+    <dimen name="font_size_hint">14sp</dimen>
+    <dimen name="font_size_prompt">16sp</dimen>
+    <dimen name="font_size_value">20sp</dimen>
+    <dimen name="font_button">14sp</dimen>
+    <dimen name="font_edit_text">24sp</dimen>
+    <dimen name="font_size_key">24sp</dimen>
+    <dimen name="font_size_headline">72sp</dimen>
+    <dimen name="list_item_spacing">16dp</dimen>
+    <dimen name="list_item_spacing_half">8dp</dimen>
+
+    <dimen name="width_logo_struck">130dp</dimen>
+    <dimen name="height_logo_struck">40dp</dimen>
+    <dimen name="font_struck">8sp</dimen>
+    <dimen name="font_struck_amount">10sp</dimen>
+    <dimen name="width_struck">250sp</dimen>
+    <dimen name="width_logo_qris">20dp</dimen>
+    <dimen name="width_logo_generate_qris">180dp</dimen>
+    <dimen name="height_logo_generate_qris">180dp</dimen>
+    <dimen name="font_title_struck">9sp</dimen>
+    <dimen name="font_dcc_symbol">14sp</dimen>
+    <dimen name="font_detail_history_emoney">7.5sp</dimen>
+    <dimen name="font_init">14sp</dimen>
+    <dimen name="font_struck_amount_traveloka">12sp</dimen>
+    <dimen name="width_dotted">1dp</dimen>
+    <dimen name="dash_width">5dp</dimen>
+    <dimen name="dash_gap">4dp</dimen>
+    <dimen name="font_12sp_display">12sp</dimen>
+
+</resources>

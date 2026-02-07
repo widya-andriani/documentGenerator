@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="width_logo_struck">195.305dp</dimen>
+    <dimen name="height_logo_struck">60.094dp</dimen>
+    <dimen name="font_struck">12.019sp</dimen>
+    <dimen name="font_struck_amount">15.023sp</dimen>
+    <dimen name="width_struck">375.587sp</dimen>
+    <dimen name="width_logo_qris">30.047dp</dimen>
+    <dimen name="width_logo_generate_qris">270.423dp</dimen>
+    <dimen name="height_logo_generate_qris">270.423dp</dimen>
+    <dimen name="font_title_struck">13.521sp</dimen>
+    <dimen name="font_dcc_symbol">21.033sp</dimen>
+    <dimen name="font_detail_history_emoney">11.268sp</dimen>
+    <dimen name="font_init">21.033sp</dimen>
+    <dimen name="font_struck_amount_traveloka">18.028sp</dimen>
+    <dimen name="width_dotted">2dp</dimen>
+    <dimen name="dash_width">6dp</dimen>
+    <dimen name="dash_gap">4dp</dimen>
+    <dimen name="font_12sp_display">11sp</dimen>
+</resources>

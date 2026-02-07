@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background when disabled -->
+    <item android:state_enabled="false" android:drawable="@drawable/btn_round_disable" />
+
+    <!-- Background when pressed (only if enabled) -->
+    <item android:state_checked="true" android:drawable="@drawable/btn_round_disable" />
+
+    <!-- Default background (when enabled and not pressed) -->
+    <item android:drawable="@drawable/btn_round_pressed" />
+</selector>
